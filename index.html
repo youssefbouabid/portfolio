@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Youssef Bouabid — E‑Portfolio</title>
+  <meta name="description" content="E-Portfolio de Youssef Bouabid — Ingénieur Big Data | Machine Learning | Business Intelligence">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <!-- Lien vers le CSS externe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="avatar">YB</div>
+        <div>
+          <div class="name">Youssef Bouabid</div>
+          <div class="role">Étudiant 5ème année — Big Data & IA</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#about">À propos</a>
+        <a class="btn" href="#projects">Projets</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card intro">
+        <h1>Ingénieur en Big Data & Machine Learning<br><span class="tag">spécialisé en Deep Learning & Business Intelligence</span></h1>
+        <p>Je transforme les données en décisions stratégiques — expertise en Python, SQL, Hadoop, Spark, Power BI et Qlik Sense. Ci‑dessous : mes compétences, projets et contact.</p>
+        <div class="cta-row">
+          <a class="btn" href="#projects">Voir mes projets</a>
+          <a class="btn" href="mailto:youssefbouabid003@gmail.com">Me contacter</a>
+          <a class="btn" href="#cv" id="download-cv">Télécharger CV</a>
+        </div>
+
+        <div style="margin-top:14px">
+          <strong class="muted">Compétences clés :</strong>
+          <div class="skills" style="margin-top:8px">
+            <div class="skill"><h4>Python</h4><div class="bar"><i style="width:95%"></i></div></div>
+            <div class="skill"><h4>Machine Learning / TensorFlow</h4><div class="bar"><i style="width:88%"></i></div></div>
+            <div class="skill"><h4>SQL / MySQL / Oracle</h4><div class="bar"><i style="width:92%"></i></div></div>
+            <div class="skill"><h4>Power BI & Qlik Sense</h4><div class="bar"><i style="width:86%"></i></div></div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="muted">Soft skills: rigueur · esprit analytique · curiosité · travail en équipe</div>
+      </div>
+
+      <aside class="card fade-up" style="align-self:start">
+        <h3 style="margin-top:0">Résumé rapide</h3>
+        <p class="muted">Objectif professionnel : devenir ingénieur Big Data spécialisé en Machine Learning et Deep Learning, avec un solide bagage en Business Intelligence.</p>
+        <hr style="border:none;height:1px;background:rgba(255,255,255,0.03);margin:12px 0">
+        <div>
+          <h4 style="margin:0 0 6px">Projets récents</h4>
+          <ul style="margin:0;padding-left:18px; color:var(--muted)">
+            <li><strong>CDG</strong> — Analyse des ventes + dashboard Power BI</li>
+            <li><strong>Redal</strong> — Conception BD BI2023 & visualisations Qlik Sense</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects" class="card">
+    <h2 style="margin-top:0">Projets & Expériences</h2>
+    <div class="grid-2" style="margin-top:12px">
+        <div class="project">
+            <h3>Dashboard Power BI — CDG</h3>
+            <p class="muted">Requêtes SQL avancées, analyse des ventes, KPI, et dashboards interactifs pour suivre la performance commerciale.</p>
+            <div style="margin-top:8px"><button class="btn" onclick="openModal('p1')">Détails</button></div>
+        </div>
+      <div id="modal" class="modal" onclick="closeModal(event)">
+        <div class="box" role="dialog" aria-modal="true">
+          <div id="modal-body"></div>
+          <div style="text-align:right;margin-top:12px"><button class="btn" onclick="closeModal()">Fermer</button></div>
+        </div>
+      </div>
+        <div class="project">
+            <h3>Base BI2023 + Qlik Sense — Redal</h3>
+            <p class="muted">Conception d'une base MySQL (clients, produits, commandes) et création d'applications Qlik Sense pour analyser les ventes et la fidélité client.</p>
+            <div style="margin-top:8px"><button class="btn" onclick="openModal('p2')">Détails</button></div>
+        </div>
+
+        <div class="project">
+            <h3>Projet Big Data — Spark & Hadoop</h3>
+            <p class="muted">Traitement distribué de gros volumes, pipelines ETL et calculs batch pour extraire des indicateurs métiers.</p>
+            <div style="margin-top:8px"><button class="btn" onclick="openModal('p3')">Détails</button></div>
+        </div>
+
+        <div class="project">
+            <h3>VoltRover — Recharge Mobile VE</h3>
+            <p class="muted">Solution de dépannage pour véhicules électriques. Utilise la géolocalisation pour apporter une batterie de secours sur site.</p>
+            <div style="margin-top:8px">
+              <a class="btn" href="https://github.com/youssefbouabid/VoltRover-project-" target="_blank" style="text-decoration: none;">Voir sur GitHub</a>
+            </div>
+        </div>
+        
+        <div class="project">
+          <h3>CineBot — Recommandation par IA</h3>
+          <p class="muted">Système de recommandation de films intelligent utilisant un chatbot et le Traitement du Langage Naturel (TALN).</p>
+          <div style="margin-top:8px">
+             <a class="btn" href="https://github.com/youssefbouabid/syst-me-de-recommandation-de-films" target="_blank" style="text-decoration: none;">Voir sur GitHub</a>
+         </div>
+        </div>
+        <div class="project">
+          <h3>Cloud Project</h3>
+          <p class="muted">Développement d'une solution basée sur des services cloud (AWS/Azure/GCP). Description de la stack utilisée et des objectifs.</p>
+          <div style="margin-top:8px">
+          <a class="btn" href="https://github.com/youssefbouabid/CloudProject" target="_blank">Voir sur GitHub</a>
+          </div>
+        </div>
+
+    </div>
+</section>
+    <section id="about" class="card" style="margin-top:16px">
+      <h2 style="margin-top:0">À propos</h2>
+      <p class="muted">Étudiant en 5ème année, passionné par l'IA et le Big Data. J'aime résoudre des problèmes concrets avec des modèles statistiques, des pipelines de données et des dashboards qui racontent une histoire.</p>
+
+      <div style="margin-top:12px">
+        <h4>Compétences techniques détaillées</h4>
+        <ul class="muted" style="padding-left:18px">
+          <li>Langages : Python (Pandas, NumPy, Scikit‑learn, TensorFlow), Java, SQL, HTML/CSS, JavaScript</li>
+          <li>BDD & Data Modeling : MySQL, Oracle — schémas en étoile et flocon</li>
+          <li>BI & Visualisation : Power BI, Qlik Sense</li>
+          <li>Big Data : Hadoop, Spark — ingestion avec Apache NiFi</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:16px">
+    <h2 style="margin-top:0">Contact</h2>
+    <p class="muted">Tu peux me contacter directement par email, via LinkedIn ou voir mon code sur GitHub.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <div class="contact">
+            <div>Email : <a href="mailto:youssefbouabid003@gmail.com">youssefbouabid003@gmail.com</a></div>
+            <div style="margin-top:6px">LinkedIn : <a href="https://linkedin.com/in/youssef-bouabid-ba45b336b/" target="_blank">linkedin.com/in/youssef-bouabid-ba45b336b</a></div>
+            <div style="margin-top:6px">GitHub : <a href="https://github.com/youssefbouabid" target="_blank">github.com/youssefbouabid</a></div>
+        </div>
+        <div style="margin-left:auto">
+            <a class="btn" href="#" onclick="toggleTheme()">Basculer thème</a>
+        </div>
+    </div>
+</section>
+
+    <footer>
+      <div class="muted">© <span id="year"></span> Youssef Bouabid — Tous droits réservés</div>
+      <div class="download"><a id="cv" href="#" download="CV_Youssef_Bouabid.pdf">Télécharger CV (PDF)</a></div>
+    </footer>
+  </div>
+
+  <!-- Modal area -->
+  <div id="modal" class="modal" onclick="closeModal(event)">
+    <div class="box" role="dialog" aria-modal="true">
+      <div id="modal-body"></div>
+      <div style="text-align:right;margin-top:12px"><button class="btn" onclick="closeModal()">Fermer</button></div>
+    </div>
+  </div>
+
+  <script>
+    // small interactive behaviours
+    document.getElementById('year').textContent = new Date().getFullYear();
+  function openModal(id){
+      const modal = document.getElementById('modal');
+      const body = document.getElementById('modal-body');
+      let html = '';
+      let githubLink = ''; // Variable pour stocker le lien GitHub
+      let fileExtension = 'target="_blank"';
+      if(id === 'p1'){
+        html = '<h2>Dashboard Power BI — CDG</h2><p class="muted">Analyse SQL, KPIs, segmentation clients, et visualisation des ventes. Stack: Power BI, MySQL, DAX. Résultat: tableaux de bord dynamiques pour la direction commerciale.</p>';
+        // ✅ MISE À JOUR : LIEN VERS LE RAPPORT DE STAGE (DOCX)
+        projectLink = 'Rapport de stage cdg.docx';
+        buttonText = 'Voir le Rapport de Stage (DOCX)'; // Texte spécifique
+        fileExtension = 'download'; 
+      } else if(id === 'p2'){
+        html = '<h2>Base BI2023 & Qlik Sense — Redal</h2><p class="muted">Conception de la BD BI2023 (clients, produits, commandes, fournisseurs). Déploiement d\'applications Qlik Sense pour analyser les meilleurs produits, la fidélité et l\'évolution CA.</p>';
+        githubLink = 'https://github.com/youssefbouabid/nom-du-repo-qliksense'; 
+      } else if(id === 'p3'){
+        html = '<h2>Projet Big Data — Spark & Hadoop</h2><p class="muted">Pipelines ETL, traitement batch sur Hadoop, optimisation Spark pour calculs distribués. Cas d\'usage: calcul d\'agrégats à grande échelle et préparation de features pour ML.</p>';
+        githubLink = 'https://github.com/youssefbouabid/nom-du-repo-bigdata'; 
+      } else if(id === 'p4'){ // ✅ PROJET VOLTROVER
+        html = '<h2>VoltRover — Plateforme de Dépannage et Recharge VE Mobile</h2><p class="muted">VoltRover est une solution de <strong>Mobilité-as-a-Service (MaaS)</strong> conçue pour résoudre l\'anxiété de l\'autonomie des véhicules électriques. Le projet repose sur une flotte de camions équipés pour assurer le chargement immédiat des batteries des clients en situation de panne.<br><br><strong>Fonctionnalités clés :</strong> Géolocalisation, gestion des incidents et optimisation du service. </p>';
+        githubLink = 'https://github.com/youssefbouabid/VoltRover-project'; 
+      } else if(id === 'p5'){ // ✅ CAS P5 MANQUANT DANS LE CODE PRÉCÉDENT
+        html = '<h2>CineBot — Système de Recommandation de Films par Chatbot</h2><p class="muted">Implémentation d\'un système de recommandation de films interactif basé sur un chatbot. Le projet utilise le <strong>Traitement Automatique du Langage Naturel (TALN)</strong> et le <strong>Machine Learning</strong> pour analyser les requêtes des utilisateurs (genres, acteurs) et fournir des suggestions personnalisées.</p>';
+        githubLink = 'https://github.com/youssefbouabid/CineBot'; 
+      } else if(id === 'p6'){
+        html = '<h2>Cloud Project</h2><p class="muted">Conception et déploiement d\'une application sur une infrastructure Cloud. Détails techniques sur l\'architecture serverless, les bases de données Cloud et les services d\'intégration.</p>';
+        projectLink = 'https://github.com/youssefbouabid/CloudProject'; 
+      }
+      // La partie qui crée le bouton GitHub et ouvre la modale est essentielle
+      if (projectLink) {
+        html += `<div style="text-align:center; margin-top:16px"><a class="btn" href="${projectLink}" target="_blank" style="background:#24292e; color:white; padding:8px 16px; text-decoration:none; border:none;">${buttonText}</a></div>`;
+      }
+      
+      body.innerHTML = html;
+      modal.classList.add('open');
+    }
+    function closeModal(e){
+      if(e && e.target !== e.currentTarget) return; // click inside box
+      document.getElementById('modal').classList.remove('open');
+    }
+
+    // small theme toggle (light variant)
+    let light = false;
+    function toggleTheme(){
+      light = !light;
+      if(light){
+        document.documentElement.style.setProperty('--bg','#f6f8fb');
+        document.documentElement.style.setProperty('--card','#ffffff');
+        document.documentElement.style.setProperty('--muted','#4b5563');
+        document.documentElement.style.setProperty('--accent','#0ea5a3');
+        document.body.style.background = 'linear-gradient(180deg,#f6f8fb,#eef2ff)';
+        document.querySelectorAll('.card').forEach(el=>el.style.color='inherit');
+      } else {
+        document.documentElement.style.setProperty('--bg','#0f1724');
+        document.documentElement.style.setProperty('--card','#0b1220');
+        document.documentElement.style.setProperty('--muted','#94a3b8');
+        document.documentElement.style.setProperty('--accent','#06b6d4');
+        document.body.style.background = 'linear-gradient(180deg,#071021,#071b2a)';
+      }
+    }
+
+    // reveal animation for skill bars
+    window.addEventListener('load', ()=>{
+      document.querySelectorAll('.fade-up').forEach(el=>el.classList.add('reveal'));
+      setTimeout(()=>{
+        document.querySelectorAll('.bar > i').forEach(i=>{
+          const w = i.style.width || '60%';
+          i.style.width = '0%';
+          setTimeout(()=> i.style.width = w, 100);
+        })
+      },120);
+    });
+
+    // helper: replace placeholder emails & links
+    (function personalize(){
+      const email = 'youssefbouabid003@gmail.com'; // ✅ Email mis à jour
+      const linkedin = 'https://linkedin.com/in/youssef-bouabid-ba45b336b/'; // ✅ LinkedIn mis à jour
+      document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.href = 'mailto:'+email);
+      document.querySelectorAll('a[target="_blank"]').forEach(a=>{ if(a.href.includes('linkedin.com')) a.href = linkedin; });
+      document.getElementById('cv').href = 'Youssef BOUABID (4).pdf';
+    })();
+
+    // Download CV button behaviour
+    document.getElementById('download-cv').addEventListener('click', (e)=>{
+      e.preventDefault();
+      const cvLink = document.getElementById('cv').href;
+      window.location = cvLink || 'mailto:youssefbouabid003@gmail.com';
+    });
+  </script>
+</body>
+</html>
